@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "better-fa",
+  "owner": {
+    "name": "realdeal88"
+  },
+  "metadata": {
+    "description": "یک ایدهٔ خام را به یک پرامپت اجرایی و خودراستی‌آزما تبدیل کن — برگرفته از مستندات مهندسی پرامپت خود Anthropic. هر پرامپت فورج‌شده یک معیار موفقیت قابل‌راستی‌آزمایی دارد تا اجرا خودش تا «انجام‌شده» پیش برود.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "better",
+      "source": "./",
+      "displayName": "better — Prompt Forge",
+      "description": "یک ایدهٔ خام را به یک پرامپت اجرایی و خودراستی‌آزما تبدیل کن — برگرفته از مستندات مهندسی پرامپت خود Anthropic. هر پرامپت فورج‌شده یک معیار موفقیت قابل‌راستی‌آزمایی دارد تا اجرا خودش تا «انجام‌شده» پیش برود.",
+      "version": "1.0.0",
+      "author": {
+        "name": "realdeal88"
+      },
+      "homepage": "https://github.com/realdeal88/better-fa",
+      "repository": "https://github.com/realdeal88/better-fa",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "prompt-engineering",
+        "prompts",
+        "prompt-forge",
+        "claude-code",
+        "anthropic"
+      ]
+    }
+  ]
+}

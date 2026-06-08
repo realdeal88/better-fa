@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "better",
+  "displayName": "better — Prompt Forge",
+  "version": "1.0.0",
+  "description": "یک ایدهٔ خام را به یک پرامپت اجرایی و خودراستی‌آزما تبدیل کن — برگرفته از مستندات مهندسی پرامپت خود Anthropic. هر پرامپت فورج‌شده یک معیار موفقیت قابل‌راستی‌آزمایی دارد تا اجرا خودش تا «انجام‌شده» پیش برود.",
+  "author": {
+    "name": "realdeal88",
+    "url": "https://github.com/realdeal88"
+  },
+  "homepage": "https://github.com/realdeal88/better-fa",
+  "repository": "https://github.com/realdeal88/better-fa",
+  "license": "MIT",
+  "keywords": [
+    "prompt-engineering",
+    "prompts",
+    "prompt-forge",
+    "claude-code",
+    "claude-code-skill",
+    "claude-code-plugin",
+    "anthropic",
+    "claude",
+    "llm",
+    "ai"
+  ]
+}
