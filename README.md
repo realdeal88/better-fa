@@ -27,7 +27,7 @@
 
 [نصب](#نصب) · [استفاده](#استفاده) · [آناتومی یک پرامپت](#آناتومی-یک-پرامپت-فورج‌شده) · [چرا اعتماد کنیم](#چرا-اعتماد-کنیم--منشأ)
 
-`MIT` · پلاگین + اسکیل Claude Code · برگرفته از مستندات مهندسی پرامپت خود Anthropic
+`CC BY-ND 4.0` · پلاگین + اسکیل Claude Code · برگرفته از مستندات مهندسی پرامپت خود Anthropic
 
 </div>
 
@@ -124,6 +124,6 @@ cp -r better-fa/skills/better ~/.claude/skills/better
 
 ## لایسنس
 
-[MIT](LICENSE) © realdeal88
+[CC BY-ND 4.0](LICENSE) © realdeal88
 
 </div>
